@@ -1,8 +1,8 @@
 # RLE Sprint Encoder
 
-![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58.svg)
-![rank](https://make.fun/badge/Richkys1/rle-sprint-encoder/rank.svg)
-![reward](https://make.fun/badge/Richkys1/rle-sprint-encoder/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/Richkys1/rle-sprint-encoder/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/Richkys1/rle-sprint-encoder/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 
 Run-length encoder for a single line of lowercase letters: `aaabbc` becomes
 `a3b2c1`, counts always written, however long the run. It reads the one
